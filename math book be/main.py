@@ -8,7 +8,6 @@ from constants import SERVER_URL, PORT, ENV
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     yield
-
 app = FastAPI(lifespan=lifespan)
 
 
